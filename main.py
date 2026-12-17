@@ -30,7 +30,8 @@ CONFESSION = (
 )
 MAX_CHARS = 140
 # A 30-day month holds 43,200 minutes; the joke's count is that
-# minus the one legitimate monthly run.
+# minus the one legitimate monthly run -- every other minute of
+# the month was the agent checking for a reaction.
 MINUTES_IN_30_DAYS = 30 * 24 * 60
 
 
